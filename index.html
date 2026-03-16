@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prestige Cuts | Barber Shop Demo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="#home" class="brand"><span class="brand-mark">PC</span><span>Prestige Cuts</span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="active">Home</a>
+        <a href="#services">Services</a>
+        <a href="#demos">Demos</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-cta">
+        <a href="#bookingDemo" class="btn btn-primary desktop-only">Book Now</a>
+        <button class="menu-btn" id="menuBtn">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <span class="pill">Barber shop demo website</span>
+          <h1>Sharp cuts. Clean design. Strong first impression.</h1>
+          <p>This demo includes two versions of a barber shop website: one standard presentation site and one version with a front-end booking feature.</p>
+          <div class="hero-actions">
+            <a href="#basicDemo" class="btn btn-secondary">Standard Demo</a>
+            <a href="#bookingDemo" class="btn btn-primary">Booking Demo</a>
+          </div>
+        </div>
+        <div class="hero-card reveal">
+          <div class="hero-visual">
+            <div class="hero-overlay">
+              <h3>Classic craftsmanship, modern presentation</h3>
+              <p class="small">Built with separate HTML, CSS, and JavaScript files.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="container">
+        <div class="section-head reveal">
+          <div><span class="pill">Services</span><h2>What clients can get</h2></div>
+          <p>Service cards used in both versions.</p>
+        </div>
+        <div class="services-grid">
+          <article class="card reveal"><div class="service-icon">✂</div><h3>Classic Cut</h3><p>Precision haircut with consultation and finish.</p><div class="price-row"><span>45 min</span><span>R180</span></div></article>
+          <article class="card reveal"><div class="service-icon">🪒</div><h3>Beard Sculpt</h3><p>Detailed beard trim and shaping.</p><div class="price-row"><span>30 min</span><span>R120</span></div></article>
+          <article class="card reveal"><div class="service-icon">💈</div><h3>Fade Package</h3><p>Modern fade with detailing and edges.</p><div class="price-row"><span>50 min</span><span>R220</span></div></article>
+          <article class="card reveal"><div class="service-icon">🔥</div><h3>Full Groom</h3><p>Haircut, beard service, and styling.</p><div class="price-row"><span>75 min</span><span>R320</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="demos">
+      <div class="container">
+        <div class="section-head reveal">
+          <div><span class="pill">Two versions</span><h2>Switch between demos</h2></div>
+          <p>One simple business website and one booking-enabled version.</p>
+        </div>
+
+        <div class="demo-switcher reveal">
+          <button class="switch-btn active" data-target="basicDemo">Standard Demo</button>
+          <button class="switch-btn" data-target="bookingDemo">Booking Demo</button>
+        </div>
+
+        <div class="demo-panel active" id="basicDemo">
+          <div class="split">
+            <div class="info-panel reveal">
+              <span class="pill">Without booking</span>
+              <h3>Clean landing page version</h3>
+              <p class="small intro-space">Best for a barber shop that only wants to show its brand, prices, and contact details online.</p>
+              <div class="feature-grid intro-space">
+                <article class="card"><div class="feature-icon">★</div><h3>Professional first impression</h3><p>Strong hero layout and clean typography.</p></article>
+                <article class="card"><div class="feature-icon">⚡</div><h3>Fast to customize</h3><p>Easy to swap out text, prices, and images.</p></article>
+                <article class="card"><div class="feature-icon">📱</div><h3>Responsive</h3><p>Works across desktop and mobile screens.</p></article>
+              </div>
+            </div>
+            <div class="info-panel reveal">
+              <span class="pill">Suggested blocks</span>
+              <div class="hours">
+                <div class="hour-row"><span>Hero section</span><strong>Brand + CTA</strong></div>
+                <div class="hour-row"><span>Services</span><strong>Prices + duration</strong></div>
+                <div class="hour-row"><span>About / Team</span><strong>Trust builder</strong></div>
+                <div class="hour-row"><span>Gallery</span><strong>Work showcase</strong></div>
+                <div class="hour-row"><span>Contact</span><strong>Phone + location</strong></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="demo-panel" id="bookingDemo">
+          <div class="split">
+            <div class="info-panel reveal">
+              <span class="pill">With booking</span>
+              <h3>Front-end booking demo</h3>
+              <p class="small intro-space">Users can pick a service, barber, date, and time. The form validates and returns a confirmation summary.</p>
+              <form class="booking-form" id="bookingForm">
+                <div class="grid-2">
+                  <div class="field"><label for="clientName">Full Name</label><input type="text" id="clientName" placeholder="Enter your name"></div>
+                  <div class="field"><label for="clientPhone">Phone Number</label><input type="tel" id="clientPhone" placeholder="071 234 5678"></div>
+                </div>
+                <div class="grid-2">
+                  <div class="field"><label for="service">Service</label><select id="service"><option value="">Select a service</option><option value="Classic Cut">Classic Cut</option><option value="Beard Sculpt">Beard Sculpt</option><option value="Fade Package">Fade Package</option><option value="Full Groom">Full Groom</option></select></div>
+                  <div class="field"><label for="barber">Barber</label><select id="barber"><option value="">Choose a barber</option><option value="Marcus Dlamini">Marcus Dlamini</option><option value="Neo Mokoena">Neo Mokoena</option><option value="Jordan Peters">Jordan Peters</option></select></div>
+                </div>
+                <div class="grid-2">
+                  <div class="field"><label for="date">Date</label><input type="date" id="date"></div>
+                  <div class="field"><label for="time">Time</label><select id="time"><option value="">Select a time</option><option>09:00</option><option>10:00</option><option>11:00</option><option>12:00</option><option>14:00</option><option>15:00</option><option>16:00</option></select></div>
+                </div>
+                <div class="field"><label for="notes">Extra Notes</label><textarea id="notes" rows="4" placeholder="Any special requests?"></textarea></div>
+                <button type="submit" class="btn btn-primary">Confirm Booking</button>
+                <div class="booking-summary" id="bookingSummary">Your booking summary will appear here.</div>
+                <div class="message" id="formMessage"></div>
+              </form>
+            </div>
+            <div class="info-panel reveal">
+              <span class="pill">Store info</span>
+              <h3>Business details block</h3>
+              <div class="hours intro-space">
+                <div class="hour-row"><span>Monday - Friday</span><strong>08:00 - 18:00</strong></div>
+                <div class="hour-row"><span>Saturday</span><strong>08:00 - 16:00</strong></div>
+                <div class="hour-row"><span>Sunday</span><strong>Closed</strong></div>
+                <div class="hour-row"><span>Location</span><strong>Rosebank, Johannesburg</strong></div>
+                <div class="hour-row"><span>Phone</span><strong>+27 71 555 0193</strong></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="container footer-row">
+      <div><strong>Prestige Cuts Demo</strong><p>Separate HTML, CSS, and JavaScript files.</p></div>
+      <div><p>Email: bookings@prestigecuts.demo</p><p>Phone: +27 71 555 0193</p></div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
